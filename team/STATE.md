@@ -1,7 +1,7 @@
 # Team state (maintained by Priya Raman, tech lead)
 
-- **Sprint:** 2 (started Mon 2026-11-23; Sprint 1 ran 2026-11-16 to 11-20)
-- **Workday count:** 10 (Day 1 = Mon 2026-11-16, onboarding; Day 2 = Tue 2026-11-17; Day 3 = Wed 2026-11-18; Day 4 = Thu 2026-11-19; Day 5 = Fri 2026-11-20; Day 6 = Mon 2026-11-23, Sprint 2 planning; Day 7 = Tue 2026-11-24; Day 8 = Wed 2026-11-25; Day 9 = Thu 2026-11-26, US Thanksgiving; Day 10 = Fri 2026-11-27, Sprint 2 retro)
+- **Sprint:** 3 (started Mon 2026-11-30; Sprint 1 ran 2026-11-16 to 11-20; Sprint 2 ran 2026-11-23 to 11-27)
+- **Workday count:** 11 (Day 1 = Mon 2026-11-16, onboarding; Day 2 = Tue 2026-11-17; Day 3 = Wed 2026-11-18; Day 4 = Thu 2026-11-19; Day 5 = Fri 2026-11-20; Day 6 = Mon 2026-11-23, Sprint 2 planning; Day 7 = Tue 2026-11-24; Day 8 = Wed 2026-11-25; Day 9 = Thu 2026-11-26, US Thanksgiving; Day 10 = Fri 2026-11-27, Sprint 2 retro; Day 11 = Mon 2026-11-30, Sprint 3 planning)
 - **Julian's level:** mid-level Spring Boot developer (new hire)
 
 ## Julian: skill observations
@@ -32,6 +32,8 @@ Baseline from PAR-101 (branch `feature/PAR-101-order-service`, commit 3e42b81, p
 - Day 9 (2026-11-26, Thu, Thanksgiving): still no new commits, branches, PR or replies (9 workdays since 3e42b81). The Mon, Tue and Wed emails are all **unread** (the Fri retro is the last one read). Sent a holiday one-liner only; nothing assigned. Main verify green.
 - Day 10 (2026-11-27, Fri, Sprint 2 retro): still no new commits, branches, PR or replies (10 workdays since 3e42b81; `git ls-remote` confirms only `main` + PAR-101). The Nov 18 and Nov 23–26 emails are all unread. Sent a short retro: honest (0 merges in two sprints), warm, asked him to pick an email cadence (daily / weekly / on push; default on push from Mon), and proposed Sprint 3 around PAR-108 only.
 
+- Day 11 (2026-11-30, Mon, Sprint 3 planning): still no new commits, branches, PR or replies (11 workdays since 3e42b81; `git ls-remote` shows only `main` + PAR-101). The Fri retro email **was read** (no UNREAD label) but got no reply and no cadence choice, so the default applies: **email only "on push"** from Tue 12-01. Sent one short Sprint 3 note: PAR-108 is the only commitment, PAR-101 slice optional, pairing offer repeated. Main verify green.
+
 ## Taught so far
 
 - Day 1: project layout, local run with Docker Compose, Flyway migration rules, branch naming.
@@ -41,6 +43,8 @@ Baseline from PAR-101 (branch `feature/PAR-101-order-service`, commit 3e42b81, p
 - Day 3: suggested slicing PAR-102 into four pushes (defaults+envelope, size/page bounds, sort whitelist, tie-break `@DataJpaTest`); encouraged draft PRs.
 
 ## Open threads
+
+- 2026-11-30 (Mon): Sprint 3 note sent; cadence is now **on push**. Tue–Thu runs: if there is no new branch, PR or reply, **don't send an email**. Just append a JOURNAL line (and a STATE line) and push. If there's any activity, review it promptly and generously and email (PAR-108: approve if the commands were verified and verify is green; PAR-101: approve once the 255 test is in). Fri 12-04: short Sprint 3 retro email regardless. If Sprint 3 also closes with no activity, the retro should be very short and suggest pausing the sim/standups until he replies, rather than continuing weekly planning into silence.
 
 - 2026-11-27 (Fri): retro sent. **Mon 11-30 = Sprint 3 planning.** If he replied with a cadence, honour it. If no reply: switch to "on push" — send one short Monday planning note (PAR-108 as the only commitment), then skip daily emails on days with no new activity (still update JOURNAL each run). Any branch/PR/reply → review promptly and generously (PAR-108: approve if commands verified + verify green; PAR-101: approve once the 255 test is in).
 
