@@ -52,7 +52,7 @@ Acceptance criteria:
 - `./mvnw -B verify` is green.
 
 ### PAR-108: Docs: README troubleshooting section
-**Status:** TODO (offered 2026-11-23 as an optional warm-up; 2026-11-27: proposed as the sole Sprint 3 commitment; 2026-11-30: confirmed as the Sprint 3 commitment, not started) · **Type:** Docs / Chore · **Estimate:** 30 min
+**Status:** TODO (offered 2026-11-23 as an optional warm-up; 2026-11-27: proposed as the sole Sprint 3 commitment; 2026-11-30: confirmed as the Sprint 3 commitment, not started; 2026-12-01: not started) · **Type:** Docs / Chore · **Estimate:** 30 min
 Branch: `feature/PAR-108-readme-troubleshooting`
 - README gains a "Troubleshooting" section: port 5432 already in use, Docker not running, resetting the local DB (`docker compose down -v`), stopping everything.
 - Every documented command is run by the author first.
