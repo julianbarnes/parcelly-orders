@@ -97,3 +97,11 @@
 - **Assigned:** nothing new. PAR-108 remains the sole Sprint 3 commitment.
 - **Email:** none sent (on-push cadence: no activity, no email).
 - **Feedback summary:** n/a (no new work).
+
+## 2026-12-03 (Thursday): Day 14
+
+- **Julian's work reviewed:** none new. Remote has only `main` and `feature/PAR-101-order-service` (3e42b81), no PR (`gh` not installed; `git fetch --all --prune` used). Main `./mvnw -B verify` green.
+- **Emails from Julian:** none. Every [Parcelly] thread from the last 7 days has a single message.
+- **Assigned:** nothing new. PAR-108 remains the sole Sprint 3 commitment.
+- **Email:** none sent (on-push cadence: no activity, no email). Friday retro tomorrow.
+- **Feedback summary:** n/a (no new work).
