@@ -3,6 +3,9 @@
 Status: `TODO` · `IN PROGRESS` · `IN REVIEW` · `DONE`
 Branch convention: `feature/PAR-xxx-short-desc`
 
+## Status 2026-12-04: standups PAUSED
+Sprint 3 closed with 0 merges (third in a row). Sprint 4 is not planned until Julian replies or pushes. PAR-108 is the restart ticket.
+
 ## Sprint 3 (Mon 2026-11-30 to Fri 2026-12-04), confirmed 2026-11-30
 
 Commitment: PAR-108 only. PAR-101 slice optional. Sprint 2 closed with 0 merges. Emails only on activity, plus a Friday retro.
@@ -52,7 +55,7 @@ Acceptance criteria:
 - `./mvnw -B verify` is green.
 
 ### PAR-108: Docs: README troubleshooting section
-**Status:** TODO (offered 2026-11-23 as an optional warm-up; 2026-11-27: proposed as the sole Sprint 3 commitment; 2026-11-30: confirmed as the Sprint 3 commitment, not started; 2026-12-01: not started; 2026-12-02: not started) · **Type:** Docs / Chore · **Estimate:** 30 min
+**Status:** TODO (offered 2026-11-23 as an optional warm-up; 2026-11-27: proposed as the sole Sprint 3 commitment; 2026-11-30: confirmed as the Sprint 3 commitment, not started; 2026-12-01: not started; 2026-12-02: not started; 2026-12-04: not started, Sprint 3 closed, kept as the restart ticket) · **Type:** Docs / Chore · **Estimate:** 30 min
 Branch: `feature/PAR-108-readme-troubleshooting`
 - README gains a "Troubleshooting" section: port 5432 already in use, Docker not running, resetting the local DB (`docker compose down -v`), stopping everything.
 - Every documented command is run by the author first.

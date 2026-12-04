@@ -105,3 +105,11 @@
 - **Assigned:** nothing new. PAR-108 remains the sole Sprint 3 commitment.
 - **Email:** none sent (on-push cadence: no activity, no email). Friday retro tomorrow.
 - **Feedback summary:** n/a (no new work).
+
+## 2026-12-04 (Friday): Day 15, Sprint 3 retro
+
+- **Julian's work reviewed:** none new. Remote has only `main` and `feature/PAR-101-order-service` (3e42b81), no PR (`gh` not installed; `git ls-remote` used). Main `./mvnw -B verify` green.
+- **Emails from Julian:** none. Every [Parcelly] thread from the last 10 days has a single message.
+- **Retro:** short and warm. Sprint 3 closed with 0 merges (third sprint in a row); PAR-101 quality acknowledged. **Standups paused**; asked him to reply "back", "pair" or "change it", or just push.
+- **Sprint 4:** not planned. PAR-108 is the restart ticket.
+- **Feedback summary:** n/a (no new work).

@@ -1,7 +1,7 @@
 # Team state (maintained by Priya Raman, tech lead)
 
 - **Sprint:** 3 (started Mon 2026-11-30; Sprint 1 ran 2026-11-16 to 11-20; Sprint 2 ran 2026-11-23 to 11-27)
-- **Workday count:** 14 (Day 1 = Mon 2026-11-16, onboarding; Day 2 = Tue 2026-11-17; Day 3 = Wed 2026-11-18; Day 4 = Thu 2026-11-19; Day 5 = Fri 2026-11-20; Day 6 = Mon 2026-11-23, Sprint 2 planning; Day 7 = Tue 2026-11-24; Day 8 = Wed 2026-11-25; Day 9 = Thu 2026-11-26, US Thanksgiving; Day 10 = Fri 2026-11-27, Sprint 2 retro; Day 11 = Mon 2026-11-30, Sprint 3 planning; Day 12 = Tue 2026-12-01; Day 13 = Wed 2026-12-02; Day 14 = Thu 2026-12-03)
+- **Workday count:** 15 (Day 1 = Mon 2026-11-16, onboarding; Day 2 = Tue 2026-11-17; Day 3 = Wed 2026-11-18; Day 4 = Thu 2026-11-19; Day 5 = Fri 2026-11-20; Day 6 = Mon 2026-11-23, Sprint 2 planning; Day 7 = Tue 2026-11-24; Day 8 = Wed 2026-11-25; Day 9 = Thu 2026-11-26, US Thanksgiving; Day 10 = Fri 2026-11-27, Sprint 2 retro; Day 11 = Mon 2026-11-30, Sprint 3 planning; Day 12 = Tue 2026-12-01; Day 13 = Wed 2026-12-02; Day 14 = Thu 2026-12-03; Day 15 = Fri 2026-12-04, Sprint 3 retro)
 - **Julian's level:** mid-level Spring Boot developer (new hire)
 
 ## Julian: skill observations
@@ -39,6 +39,8 @@ Baseline from PAR-101 (branch `feature/PAR-101-order-service`, commit 3e42b81, p
 
 - Day 14 (2026-12-03, Thu): still no new commits, branches, PR or replies (14 workdays since 3e42b81; remote shows only `main` + PAR-101). Gmail: every [Parcelly] thread in the last 7 days still has a single message. On-push cadence, so **no email sent**. Main verify green.
 
+- Day 15 (2026-12-04, Fri, Sprint 3 retro): still no new commits, branches, PR or replies (15 workdays since 3e42b81; remote shows only `main` + PAR-101). Gmail: every [Parcelly] thread from the last 10 days has a single message. Sent a short retro: third sprint with 0 merges, PAR-101 quality praised again, **standups paused** until he replies ("back" / "pair" / "change it") or pushes. Sprint 4 not planned. Main verify green.
+
 ## Taught so far
 
 - Day 1: project layout, local run with Docker Compose, Flyway migration rules, branch naming.
@@ -48,6 +50,8 @@ Baseline from PAR-101 (branch `feature/PAR-101-order-service`, commit 3e42b81, p
 - Day 3: suggested slicing PAR-102 into four pushes (defaults+envelope, size/page bounds, sort whitelist, tie-break `@DataJpaTest`); encouraged draft PRs.
 
 ## Open threads
+
+- 2026-12-04 (Fri): **SIM PAUSED.** Sprint 3 retro sent and standups paused; no Sprint 4 planned. Next runs: check remote refs + Gmail. If there's no activity, **send no email**. Add one JOURNAL line, and don't keep appending STATE lines every day (a weekly line is enough). On a reply of "back": restart with PAR-108 as the sole commitment. On "pair": give a concrete 30-min agenda to open the PAR-101 PR. On "change it": honour what he asks. On a push or PR: review it promptly and generously and resume normal standups.
 
 - 2026-12-03 (Thu): silent day, no email. **Fri 12-04: short Sprint 3 retro email regardless.** Sprint 3 is closing with 0 activity, so keep it very short and warm, and suggest pausing the standups until he replies (don't plan Sprint 4 into silence). Any branch/PR/reply before then → review promptly and generously.
 
