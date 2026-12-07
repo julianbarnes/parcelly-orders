@@ -113,3 +113,7 @@
 - **Retro:** short and warm. Sprint 3 closed with 0 merges (third sprint in a row); PAR-101 quality acknowledged. **Standups paused**; asked him to reply "back", "pair" or "change it", or just push.
 - **Sprint 4:** not planned. PAR-108 is the restart ticket.
 - **Feedback summary:** n/a (no new work).
+
+## 2026-12-07 (Monday): Day 16, standups paused
+
+- No new work: the remote has only `main` and `feature/PAR-101-order-service` (3e42b81), and there's no PR (`gh` not installed; checked with `git ls-remote`). Julian hasn't replied: each [Parcelly] thread from the last 7 days has one message. Main `./mvnw -B verify` is green. Standups are paused, so no email went out and no sprint was planned.
