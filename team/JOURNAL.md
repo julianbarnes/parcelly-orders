@@ -129,3 +129,7 @@
 ## 2026-12-10 (Thursday): Day 19, standups paused
 
 - No new work: the remote has only `main` and `feature/PAR-101-order-service` (3e42b81), and there's no PR (`gh` not installed; checked with `git fetch --all --prune`). Julian hasn't replied: each [Parcelly] thread from the last 14 days has one message. Main `./mvnw -B verify` is green. Standups are paused, so no email went out.
+
+## 2026-12-11 (Friday): Day 20, standups paused
+
+- No new work: the remote has only `main` and `feature/PAR-101-order-service` (3e42b81), and there's no PR (`gh` not installed; checked with `git fetch --all --prune`). Julian hasn't replied: each [Parcelly] thread from the last 21 days has one message. Main `./mvnw -B verify` is green. Standups are paused, so no Friday retro was planned and no email went out.

@@ -40,7 +40,7 @@ Baseline from PAR-101 (branch `feature/PAR-101-order-service`, commit 3e42b81, p
 - Day 14 (2026-12-03, Thu): still no new commits, branches, PR or replies (14 workdays since 3e42b81; remote shows only `main` + PAR-101). Gmail: every [Parcelly] thread in the last 7 days still has a single message. On-push cadence, so **no email sent**. Main verify green.
 
 - Day 15 (2026-12-04, Fri, Sprint 3 retro): still no new commits, branches, PR or replies (15 workdays since 3e42b81; remote shows only `main` + PAR-101). Gmail: every [Parcelly] thread from the last 10 days has a single message. Sent a short retro: third sprint with 0 merges, PAR-101 quality praised again, **standups paused** until he replies ("back" / "pair" / "change it") or pushes. Sprint 4 not planned. Main verify green.
-- Week of 2026-12-07 (weekly line): Mon run saw no new work and no replies. Sim still paused, no email sent, main verify green.
+- Week of 2026-12-07 (weekly line): Mon–Fri runs (Days 16–20) saw no new work and no replies. Sim still paused, no email sent (no Fri retro while paused), main verify green.
 
 ## Taught so far
 
