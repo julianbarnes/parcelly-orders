@@ -3,6 +3,10 @@
 Status: `TODO` · `IN PROGRESS` · `IN REVIEW` · `DONE`
 Branch convention: `feature/PAR-xxx-short-desc`
 
+## Sprint 4 (Mon 2026-12-14 to Fri 2026-12-18), planned 2026-12-14
+
+Standups resumed (Julian had replied on 12-02 asking where the tickets are; the reply was missed). Commitment: PAR-101 merge-ready slice (async pairing script in the 12-14 email), then PAR-108. Next up: PAR-102.
+
 ## Status 2026-12-04: standups PAUSED
 Sprint 3 closed with 0 merges (third in a row). Sprint 4 is not planned until Julian replies or pushes. PAR-108 is the restart ticket.
 
@@ -16,7 +20,7 @@ Commitment: PAR-101 merge-ready slice only. Optional warm-up: PAR-108. Everythin
 
 
 ### PAR-101: Order API: request/response DTOs, validation, ProblemDetail errors
-**Status:** IN PROGRESS (branch `feature/PAR-101-order-service`; reviewed 2026-11-17: approve with nits, PR not yet opened. 2026-11-19: scoped down to the merge-ready slice; 2026-11-20: unchanged, carries into Sprint 2; 2026-11-23: the only Sprint 2 commitment; 2026-11-24: no change; 2026-11-25: no change; 2026-11-26: no change, Thanksgiving; 2026-11-27: no change, de-prioritised behind PAR-108 for Sprint 3, still open whenever he wants it; 2026-11-30: no change, optional in Sprint 3) · **Type:** Feature · **Estimate:** 2–4h
+**Status:** IN PROGRESS (branch `feature/PAR-101-order-service`; reviewed 2026-11-17: approve with nits, PR not yet opened. 2026-11-19: scoped down to the merge-ready slice; 2026-11-20: unchanged, carries into Sprint 2; 2026-11-23: the only Sprint 2 commitment; 2026-11-24: no change; 2026-11-25: no change; 2026-11-26: no change, Thanksgiving; 2026-11-27: no change, de-prioritised behind PAR-108 for Sprint 3, still open whenever he wants it; 2026-11-30: no change, optional in Sprint 3; 2026-12-14: Sprint 4 commitment #1, pairing script sent) · **Type:** Feature · **Estimate:** 2–4h
 
 Required before self-merge (as of 2026-11-19): (1) open the PR; (2) add 255-char → 201 boundary test; green verify. Nits 3–4 moved to PAR-107.
 
@@ -55,7 +59,7 @@ Acceptance criteria:
 - `./mvnw -B verify` is green.
 
 ### PAR-108: Docs: README troubleshooting section
-**Status:** TODO (offered 2026-11-23 as an optional warm-up; 2026-11-27: proposed as the sole Sprint 3 commitment; 2026-11-30: confirmed as the Sprint 3 commitment, not started; 2026-12-01: not started; 2026-12-02: not started; 2026-12-04: not started, Sprint 3 closed, kept as the restart ticket) · **Type:** Docs / Chore · **Estimate:** 30 min
+**Status:** TODO (offered 2026-11-23 as an optional warm-up; 2026-11-27: proposed as the sole Sprint 3 commitment; 2026-11-30: confirmed as the Sprint 3 commitment, not started; 2026-12-01: not started; 2026-12-02: not started; 2026-12-04: not started, Sprint 3 closed, kept as the restart ticket; 2026-12-14: Sprint 4 commitment #2) · **Type:** Docs / Chore · **Estimate:** 30 min
 Branch: `feature/PAR-108-readme-troubleshooting`
 - README gains a "Troubleshooting" section: port 5432 already in use, Docker not running, resetting the local DB (`docker compose down -v`), stopping everything.
 - Every documented command is run by the author first.

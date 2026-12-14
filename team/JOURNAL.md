@@ -133,3 +133,10 @@
 ## 2026-12-11 (Friday): Day 20, standups paused
 
 - No new work: the remote has only `main` and `feature/PAR-101-order-service` (3e42b81), and there's no PR (`gh` not installed; checked with `git fetch --all --prune`). Julian hasn't replied: each [Parcelly] thread from the last 21 days has one message. Main `./mvnw -B verify` is green. Standups are paused, so no Friday retro was planned and no email went out.
+
+## 2026-12-14 (Monday): Day 21, Sprint 4 planning, standups resumed
+
+- **Julian's work reviewed:** no new commits. The remote has only `main` and `feature/PAR-101-order-service` (3e42b81), and there's no PR (`gh` not installed; checked with `git fetch --all --prune`). Main `./mvnw -B verify` is green, and PAR-101 merges cleanly onto main (`git merge-tree`).
+- **Emails from Julian:** found **two replies from Wed 12-02** in the Nov 30 thread that earlier runs missed: "Let's do the pairing session" and "Where can I find the tickets?".
+- **Email sent:** an apology for missing them; an explanation that tickets live in `team/BACKLOG.md` (GitHub link) and in each email; a step-by-step async pairing script with checkpoints to get PAR-101 merged (merge main, verify, add the 255-char → 201 test, open the PR with design notes, self-merge); Sprint 4 = PAR-101 slice + PAR-108.
+- **Feedback summary:** n/a (no new code). Process fix: check every thread with replies, not just the latest message.

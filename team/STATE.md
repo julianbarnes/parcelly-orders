@@ -1,7 +1,7 @@
 # Team state (maintained by Priya Raman, tech lead)
 
-- **Sprint:** 3 (started Mon 2026-11-30; Sprint 1 ran 2026-11-16 to 11-20; Sprint 2 ran 2026-11-23 to 11-27)
-- **Workday count:** 15 (Day 1 = Mon 2026-11-16, onboarding; Day 2 = Tue 2026-11-17; Day 3 = Wed 2026-11-18; Day 4 = Thu 2026-11-19; Day 5 = Fri 2026-11-20; Day 6 = Mon 2026-11-23, Sprint 2 planning; Day 7 = Tue 2026-11-24; Day 8 = Wed 2026-11-25; Day 9 = Thu 2026-11-26, US Thanksgiving; Day 10 = Fri 2026-11-27, Sprint 2 retro; Day 11 = Mon 2026-11-30, Sprint 3 planning; Day 12 = Tue 2026-12-01; Day 13 = Wed 2026-12-02; Day 14 = Thu 2026-12-03; Day 15 = Fri 2026-12-04, Sprint 3 retro; Day 16 = Mon 2026-12-07, paused)
+- **Sprint:** 4 (started Mon 2026-12-14, standups resumed; Sprint 3 started Mon 2026-11-30; Sprint 1 ran 2026-11-16 to 11-20; Sprint 2 ran 2026-11-23 to 11-27)
+- **Workday count:** 21 (Day 21 = Mon 2026-12-14, Sprint 4 planning, sim resumed; Days 16–20 = 12-07..12-11 paused; Day 1 = Mon 2026-11-16, onboarding; Day 2 = Tue 2026-11-17; Day 3 = Wed 2026-11-18; Day 4 = Thu 2026-11-19; Day 5 = Fri 2026-11-20; Day 6 = Mon 2026-11-23, Sprint 2 planning; Day 7 = Tue 2026-11-24; Day 8 = Wed 2026-11-25; Day 9 = Thu 2026-11-26, US Thanksgiving; Day 10 = Fri 2026-11-27, Sprint 2 retro; Day 11 = Mon 2026-11-30, Sprint 3 planning; Day 12 = Tue 2026-12-01; Day 13 = Wed 2026-12-02; Day 14 = Thu 2026-12-03; Day 15 = Fri 2026-12-04, Sprint 3 retro; Day 16 = Mon 2026-12-07, paused)
 - **Julian's level:** mid-level Spring Boot developer (new hire)
 
 ## Julian: skill observations
@@ -40,6 +40,8 @@ Baseline from PAR-101 (branch `feature/PAR-101-order-service`, commit 3e42b81, p
 - Day 14 (2026-12-03, Thu): still no new commits, branches, PR or replies (14 workdays since 3e42b81; remote shows only `main` + PAR-101). Gmail: every [Parcelly] thread in the last 7 days still has a single message. On-push cadence, so **no email sent**. Main verify green.
 
 - Day 15 (2026-12-04, Fri, Sprint 3 retro): still no new commits, branches, PR or replies (15 workdays since 3e42b81; remote shows only `main` + PAR-101). Gmail: every [Parcelly] thread from the last 10 days has a single message. Sent a short retro: third sprint with 0 merges, PAR-101 quality praised again, **standups paused** until he replies ("back" / "pair" / "change it") or pushes. Sprint 4 not planned. Main verify green.
+- **Correction (2026-12-14):** Julian *did* reply on **Wed 2026-12-02** in the Nov 30 thread (id 1a22d8f5df4b15d9): "Let's do the pairing session" and "Where can I find the tickets?". Runs from Days 13–20 missed it (they only checked the latest message per thread). So the silence was partly **discoverability**: he didn't know tickets live in `team/BACKLOG.md`. Lesson for future runs: **always open every [Parcelly] thread with messageCount > 1, and use search `subject:Parcelly newer_than:30d`**.
+- Day 21 (2026-12-14, Mon): apologised for missing his reply, explained where tickets live, sent a step-by-step async pairing script (checkpoints) for the PAR-101 merge, and planned Sprint 4 = PAR-101 slice + PAR-108. Main verify green; PAR-101 merges cleanly onto main.
 - Week of 2026-12-07 (weekly line): Mon–Fri runs (Days 16–20) saw no new work and no replies. Sim still paused, no email sent (no Fri retro while paused), main verify green.
 
 ## Taught so far
@@ -51,6 +53,8 @@ Baseline from PAR-101 (branch `feature/PAR-101-order-service`, commit 3e42b81, p
 - Day 3: suggested slicing PAR-102 into four pushes (defaults+envelope, size/page bounds, sort whitelist, tie-break `@DataJpaTest`); encouraged draft PRs.
 
 ## Open threads
+
+- 2026-12-14 (Mon): **SIM RESUMED, daily emails again.** Waiting on PAR-101 pairing checkpoints (verify green after merging main, PR link). Next runs: check *all* [Parcelly] threads (incl. replies under older subjects). Answer checkpoint replies first. Review the PR promptly (approve if the 255 test is in and verify is green). PAR-108 next, then PAR-102. If silent Tue/Wed, send a short nudge that links BACKLOG.md and don't pile on. Fri 12-18: Sprint 4 retro.
 
 - 2026-12-04 (Fri): **SIM PAUSED.** Sprint 3 retro sent and standups paused; no Sprint 4 planned. Next runs: check remote refs + Gmail. If there's no activity, **send no email**. Add one JOURNAL line, and don't keep appending STATE lines every day (a weekly line is enough). On a reply of "back": restart with PAR-108 as the sole commitment. On "pair": give a concrete 30-min agenda to open the PAR-101 PR. On "change it": honour what he asks. On a push or PR: review it promptly and generously and resume normal standups.
 
