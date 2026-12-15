@@ -1,7 +1,7 @@
 # Team state (maintained by Priya Raman, tech lead)
 
 - **Sprint:** 4 (started Mon 2026-12-14, standups resumed; Sprint 3 started Mon 2026-11-30; Sprint 1 ran 2026-11-16 to 11-20; Sprint 2 ran 2026-11-23 to 11-27)
-- **Workday count:** 21 (Day 21 = Mon 2026-12-14, Sprint 4 planning, sim resumed; Days 16–20 = 12-07..12-11 paused; Day 1 = Mon 2026-11-16, onboarding; Day 2 = Tue 2026-11-17; Day 3 = Wed 2026-11-18; Day 4 = Thu 2026-11-19; Day 5 = Fri 2026-11-20; Day 6 = Mon 2026-11-23, Sprint 2 planning; Day 7 = Tue 2026-11-24; Day 8 = Wed 2026-11-25; Day 9 = Thu 2026-11-26, US Thanksgiving; Day 10 = Fri 2026-11-27, Sprint 2 retro; Day 11 = Mon 2026-11-30, Sprint 3 planning; Day 12 = Tue 2026-12-01; Day 13 = Wed 2026-12-02; Day 14 = Thu 2026-12-03; Day 15 = Fri 2026-12-04, Sprint 3 retro; Day 16 = Mon 2026-12-07, paused)
+- **Workday count:** 22 (Day 22 = Tue 2026-12-15, short nudge; Day 21 = Mon 2026-12-14, Sprint 4 planning, sim resumed; Days 16–20 = 12-07..12-11 paused; Day 1 = Mon 2026-11-16, onboarding; Day 2 = Tue 2026-11-17; Day 3 = Wed 2026-11-18; Day 4 = Thu 2026-11-19; Day 5 = Fri 2026-11-20; Day 6 = Mon 2026-11-23, Sprint 2 planning; Day 7 = Tue 2026-11-24; Day 8 = Wed 2026-11-25; Day 9 = Thu 2026-11-26, US Thanksgiving; Day 10 = Fri 2026-11-27, Sprint 2 retro; Day 11 = Mon 2026-11-30, Sprint 3 planning; Day 12 = Tue 2026-12-01; Day 13 = Wed 2026-12-02; Day 14 = Thu 2026-12-03; Day 15 = Fri 2026-12-04, Sprint 3 retro; Day 16 = Mon 2026-12-07, paused)
 - **Julian's level:** mid-level Spring Boot developer (new hire)
 
 ## Julian: skill observations
@@ -53,6 +53,8 @@ Baseline from PAR-101 (branch `feature/PAR-101-order-service`, commit 3e42b81, p
 - Day 3: suggested slicing PAR-102 into four pushes (defaults+envelope, size/page bounds, sort whitelist, tie-break `@DataJpaTest`); encouraged draft PRs.
 
 ## Open threads
+
+- 2026-12-15 (Tue): no new work, no reply, and the Mon 12-14 email is **unread**. Sent a short nudge (BACKLOG link + Sprint 4 recap), nothing new assigned. Wed 12-16: if still silent, add a JOURNAL line only and **send no email** (two in a row unread is enough). Any push/PR/reply → review promptly and generously. Fri 12-18: short Sprint 4 retro regardless.
 
 - 2026-12-14 (Mon): **SIM RESUMED, daily emails again.** Waiting on PAR-101 pairing checkpoints (verify green after merging main, PR link). Next runs: check *all* [Parcelly] threads (incl. replies under older subjects). Answer checkpoint replies first. Review the PR promptly (approve if the 255 test is in and verify is green). PAR-108 next, then PAR-102. If silent Tue/Wed, send a short nudge that links BACKLOG.md and don't pile on. Fri 12-18: Sprint 4 retro.
 

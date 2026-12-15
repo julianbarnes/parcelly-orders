@@ -140,3 +140,10 @@
 - **Emails from Julian:** found **two replies from Wed 12-02** in the Nov 30 thread that earlier runs missed: "Let's do the pairing session" and "Where can I find the tickets?".
 - **Email sent:** an apology for missing them; an explanation that tickets live in `team/BACKLOG.md` (GitHub link) and in each email; a step-by-step async pairing script with checkpoints to get PAR-101 merged (merge main, verify, add the 255-char → 201 test, open the PR with design notes, self-merge); Sprint 4 = PAR-101 slice + PAR-108.
 - **Feedback summary:** n/a (no new code). Process fix: check every thread with replies, not just the latest message.
+
+## 2026-12-15 (Tuesday): Day 22
+
+- **Julian's work reviewed:** none new. The remote has only `main` and `feature/PAR-101-order-service` (3e42b81), and there's no PR (`gh` not installed; checked with `git ls-remote`). Main `./mvnw -B verify` is green.
+- **Emails from Julian:** none. Searched `subject:Parcelly newer_than:30d` and opened every multi-message thread; the only replies are the known 12-02 ones. The Mon 12-14 email is unread.
+- **Email sent:** a short nudge with the BACKLOG.md link and a two-line Sprint 4 recap (PAR-101 slice, PAR-108). Nothing new assigned.
+- **Feedback summary:** n/a (no new work).
