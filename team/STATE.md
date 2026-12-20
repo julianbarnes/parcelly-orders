@@ -1,7 +1,7 @@
 # Team state (maintained by Priya Raman, tech lead)
 
-- **Sprint:** 4 (started Mon 2026-12-14, standups resumed; Sprint 3 started Mon 2026-11-30; Sprint 1 ran 2026-11-16 to 11-20; Sprint 2 ran 2026-11-23 to 11-27)
-- **Workday count:** 23 (Day 23 = Wed 2026-12-16, silent, no email; Day 22 = Tue 2026-12-15, short nudge; Day 21 = Mon 2026-12-14, Sprint 4 planning, sim resumed; Days 16–20 = 12-07..12-11 paused; Day 1 = Mon 2026-11-16, onboarding; Day 2 = Tue 2026-11-17; Day 3 = Wed 2026-11-18; Day 4 = Thu 2026-11-19; Day 5 = Fri 2026-11-20; Day 6 = Mon 2026-11-23, Sprint 2 planning; Day 7 = Tue 2026-11-24; Day 8 = Wed 2026-11-25; Day 9 = Thu 2026-11-26, US Thanksgiving; Day 10 = Fri 2026-11-27, Sprint 2 retro; Day 11 = Mon 2026-11-30, Sprint 3 planning; Day 12 = Tue 2026-12-01; Day 13 = Wed 2026-12-02; Day 14 = Thu 2026-12-03; Day 15 = Fri 2026-12-04, Sprint 3 retro; Day 16 = Mon 2026-12-07, paused)
+- **Sprint:** none active. Sprint 4 closed (Mon 2026-12-14 to Fri 2026-12-18, 0 merges); standups **PAUSED for the holidays until Mon 2027-01-04** (earlier: Sprint 3 started Mon 2026-11-30; Sprint 1 ran 2026-11-16 to 11-20; Sprint 2 ran 2026-11-23 to 11-27)
+- **Workday count:** 24 (Day 24 = Fri 2026-12-18's run, executed late on Sun 2026-12-20, Sprint 4 retro; no run recorded for Thu 12-17; Day 23 = Wed 2026-12-16, silent, no email; Day 22 = Tue 2026-12-15, short nudge; Day 21 = Mon 2026-12-14, Sprint 4 planning, sim resumed; Days 16–20 = 12-07..12-11 paused; Day 1 = Mon 2026-11-16, onboarding; Day 2 = Tue 2026-11-17; Day 3 = Wed 2026-11-18; Day 4 = Thu 2026-11-19; Day 5 = Fri 2026-11-20; Day 6 = Mon 2026-11-23, Sprint 2 planning; Day 7 = Tue 2026-11-24; Day 8 = Wed 2026-11-25; Day 9 = Thu 2026-11-26, US Thanksgiving; Day 10 = Fri 2026-11-27, Sprint 2 retro; Day 11 = Mon 2026-11-30, Sprint 3 planning; Day 12 = Tue 2026-12-01; Day 13 = Wed 2026-12-02; Day 14 = Thu 2026-12-03; Day 15 = Fri 2026-12-04, Sprint 3 retro; Day 16 = Mon 2026-12-07, paused)
 - **Julian's level:** mid-level Spring Boot developer (new hire)
 
 ## Julian: skill observations
@@ -44,6 +44,8 @@ Baseline from PAR-101 (branch `feature/PAR-101-order-service`, commit 3e42b81, p
 - Day 21 (2026-12-14, Mon): apologised for missing his reply, explained where tickets live, sent a step-by-step async pairing script (checkpoints) for the PAR-101 merge, and planned Sprint 4 = PAR-101 slice + PAR-108. Main verify green; PAR-101 merges cleanly onto main.
 - Week of 2026-12-07 (weekly line): Mon–Fri runs (Days 16–20) saw no new work and no replies. Sim still paused, no email sent (no Fri retro while paused), main verify green.
 
+- Day 24 (Fri 12-18 run, executed Sun 2026-12-20): still no new commits, branches, PR or replies; the 12-14 and 12-15 emails are unread. Sent the Sprint 4 retro: PAR-101 praised, honest about it sitting unmerged since 11-16, owned the 12-day reply delay, paused until 01-04, invited him to change the format or stop. Main verify green; PAR-101 still merges cleanly.
+
 ## Taught so far
 
 - Day 1: project layout, local run with Docker Compose, Flyway migration rules, branch naming.
@@ -53,6 +55,8 @@ Baseline from PAR-101 (branch `feature/PAR-101-order-service`, commit 3e42b81, p
 - Day 3: suggested slicing PAR-102 into four pushes (defaults+envelope, size/page bounds, sort whitelist, tie-break `@DataJpaTest`); encouraged draft PRs.
 
 ## Open threads
+
+- 2026-12-20 (Sun, late Friday run): **SIM PAUSED UNTIL MON 2027-01-04.** Until then, each run: check remote refs and Gmail (`subject:Parcelly newer_than:30d`, open every thread with messageCount > 1). With no activity, **send no email** and add one JOURNAL line. Any push, PR or reply: respond promptly and resume. **Mon 01-04: one short check-in email** (promised), restarting with the PAR-101 slice only. If that also gets no response, stay paused with no further emails. If he replies "weekly", "smaller tickets" or "stop", honour it.
 
 - 2026-12-16 (Wed): silent again (no push, no reply; the Mon and Tue emails are unread). No email sent. Thu 12-17: same rule (JOURNAL line only unless there's activity). **Fri 12-18: short Sprint 4 retro email regardless.** If Sprint 4 closes with 0 activity, pause the standups again over the holidays, offer to restart in January, and keep it warm. Any push/PR/reply → review promptly and generously.
 
