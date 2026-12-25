@@ -162,3 +162,7 @@
 ## 2026-12-22 (Tuesday): Day 25, standups paused
 
 - No new work: the remote has only `main` and `feature/PAR-101-order-service` (3e42b81); no PR seen from the remote (`gh` not used, so PRs weren't listed directly). Main `./mvnw -B verify` is green. Gmail (`subject:Parcelly newer_than:21d`): no new replies; the only multi-message thread is the known Nov 30 one, last message 12-02. The 12-14, 12-15 and 12-20 emails are unread. Standups are paused until Mon 2027-01-04, so no email went out and nothing was assigned. There is no entry for Mon 12-21.
+
+## 2026-12-25 (Friday): Day 26, Christmas Day, standups paused
+
+- No new work: the remote has only `main` and `feature/PAR-101-order-service` (3e42b81); no PR branches seen (`gh` not installed, so PRs weren't listed directly). Main `./mvnw -B verify` is green. Gmail (`subject:Parcelly newer_than:30d`): no new replies; the only multi-message thread is the known Nov 30 one, last message 12-02. The 12-14, 12-15 and 12-20 emails are unread. Standups are paused until Mon 2027-01-04, so no email or Friday retro went out and nothing was assigned. There are no entries for Wed 12-23 or Thu 12-24.
