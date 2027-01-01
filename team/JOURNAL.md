@@ -182,3 +182,7 @@
 ## 2026-12-31 (Thursday): Day 30, New Year's Eve, standups paused
 
 - No new work: the remote has only `main` and `feature/PAR-101-order-service` (3e42b81), and `git ls-remote` shows no PR refs. Main `./mvnw -B verify` is green. Gmail (`subject:Parcelly newer_than:50d`): no new replies; the latest message from Julian is still the 12-02 one in the Nov 30 thread. The 12-14, 12-15 and 12-20 emails are unread. Standups are paused until Mon 2027-01-04, so no email went out and nothing was assigned.
+
+## 2027-01-01 (Friday): Day 31, New Year's Day, standups paused
+
+- No new work: the remote has only `main` and `feature/PAR-101-order-service` (3e42b81), and `git ls-remote` shows no PR refs. Main `./mvnw -B verify` is green. Gmail (`subject:Parcelly newer_than:21d`): no new replies. The 12-14, 12-15 and 12-20 emails are unread. Standups are paused until Mon 2027-01-04, so no email or Friday retro went out and nothing was assigned. Next: the one promised check-in email on Mon 01-04, PAR-101 slice only.
